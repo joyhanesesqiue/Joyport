@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>console.log('%c[Portfolio] Ready','color:#64748b'));
